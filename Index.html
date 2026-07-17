@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UFT-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>marilianflow</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        .banner{
+            position:relative;
+            width:100%;
+            height:400px;
+            margin:-35px auto;
+            overflow:hidden;
+            border-radius:30px;
+            padding:1px 1px;
+        }
+
+        .banner img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+            margin: 1px auto;
+            
+        }
+
+        .overlay{
+
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: transparent;
+        }
+
+        .contenido-banner{
+            width:80%;
+            background:transparent;
+            border-radius:20px;
+            padding:30px;
+            text-align:center;
+            color:white;
+        }
+        .contenido-banner h1{
+            font-family:'Modern romance',sans-serif;
+            font-size:50px;
+            font-weight:700;
+            letter-spacing: 1px;
+            color:#1465BB;
+            line-height:1.2;
+            transition: opacity .5s ease;
+        }
+        .contenido-banner p{
+            font-family:'Poppins',sans-serif;
+            margin-top:20px;
+            font-size:20px;
+            color:#6b7280;
+        }
+
+
+
+</style>
+	<header class="header">
+		<div class="logo-frame">
+			<img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\logo.marilianflow.png" alt="logo.marilianflow.png" class="logo">
+		</div>
+		<nav class="menu">
+			<ul>
+				<li><a href="#">Inicio</a></li>
+				<li><a href="#">Progreso</a></li>
+				<li><a href="#">Iniciar sesion</a></li>
+			</ul>
+		</nav>
+	</header>
+    <section class="banner">
+
+    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\Bann-pru.png" alt="Banner">
+
+    <div class="overlay">
+
+        <div class="contenido-banner">
+            <h1 id="frase">"Mi mente esta abierta a nuevas ideas y posibilidades"</h1>
+            <p>Construye pequeños hábitosque transforman tu vida</p>
+        </div>
+
+</section>
+<section class="linea-superior"></section>
+		<section class="tarjetas">
+			<article class="tarjeta">
+				<h2>Hábitos</h2>
+				<p>Organiza tus hábitos diarios</p>
+			</article>
+
+			<article class="tarjeta">
+				<h2>Tips Saludables</h2>
+				<p>Consejos para mejorar tu bienestar.</p>
+			</article>
+
+			<article class="tarjeta">
+				<h2>Seguimiento</h2>
+				<p>Visualiza tu progreso.</p>
+			</article>
+			
+		</section>
+
+		<section class="linea-inferior"></section>
+
+		<section class="dashboard">
+    <div class="panel panel-pequeno">
+        <h2>Progreso diario</h2>
+          <div class="progreso-circular">
+            <div class="centro">
+               <span class="porcentaje">28%</span>
+        </div>
+    </div>
+        <p class="mensaje">¡Vas por buen camino, sigue así!</p>
+    </div>
+    
+    <div class="panel panel-grande">
+        <h2>Resumen semanal</h2>
+         <div class="summary-layout">
+            <div class="summary-grid">
+                <article class="habit-card">
+                    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\gota.svg" alt="gota" class="logo">
+                    <h3>Hidratación</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width:50%"></div>
+                    </div>
+                        <span class="progress-percent">50%</span>
+                </article>
+
+                <article class="habit-card">
+                    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\pesas.svg" alt="pesas" class="logo">
+                    <h3>Ejercicio</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width:65%"></div>
+                    </div>
+                    <span class="progress-percent">65%</span>
+                </article>
+
+                <article class="habit-card">
+                    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\sueno.svg" alt="sueno" class="logo">
+                    <h3>Sueño</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width:92%"></div>
+                    </div>
+                        <span class="progress-percent">92%</span>
+                </article>
+
+                <article class="habit-card">
+                    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\libro.svg" alt="libro" class="logo">
+                    <h3>Lectura</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width:40%"></div>
+                    </div>
+                        <span class="progress-percent">40%</span>
+                </article>
+            </div>
+            <aside class="summary-info">
+
+                <div class="summary-item">
+                    <h3>Racha actual</h3>
+                    <p>8 días consecutivos</p>
+                </div>
+
+                <div class="summary-item">
+                    <h3>Mejor hábito</h3>
+                    <p>Sueño 95%</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<section class="dashboard dashboard-secundario">
+    <section class="panel-grande-vacio">
+
+
+    <div class="stack-carousel">
+    
+        <button class="flecha prev">&#10094;</button>
+
+        <div class="stack-wrapper">
+
+            <div class="stack-card izquierda">
+                <p id="fraseIzquierda"></p>
+            </div>
+
+            <div class="stack-card centro">
+                
+                 <h1 id="fraseCentro">
+                 "Beber agua al despertar ayuda a activar tu organismo"
+                </h1>
+            </div>
+
+            <div class="stack-card derecha">
+                <p id="fraseDerecha"></p>
+            </div>
+
+        </div>
+
+        <button class="flecha next">&#10095;</button>
+
+    </div>
+
+    </section>
+         <div class="panel panel-pequeno-vacio">
+            <div class="dual-carousel">
+
+                <div class="image-top">
+                    <img id="imagenSuperior" src="imagenes/Img-01.jpg" alt="imgarriba">
+                </div>
+
+
+                <div class="image-bottom">
+                    <img id="imagenInferior" src="imagenes/Img-02.jpg" alt="imgabajo">
+                </div>
+
+            </div>
+
+        </div>
+        
+    </section>
+	
+    </main>
+	
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <img src="C:\Users\HP\OneDrive\Escritorio\MarilianFlow-ProyectoFinal\imagenes\logo.marilianflow.png" alt="logo.marilianflow.png" class="footer-logo">
+                    <p>
+                        Pequeños hábitos que transforman tu vida.
+                    </p>
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>Explora</h3>
+
+                    <div class="links-grid">
+
+                        <a href="#">Inicio</a>
+                        <a href="#">Hábitos</a>
+                        <a href="#">Progreso</a>
+                        <a href="#">Inspiración</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-copy">
+
+                <p>
+                © 2026 MarilianFlow | Diseñado por Lilian Cuenca
+                </p>
+
+            </div>
+        </footer>
+
+
+    
+<script src="jscript.js"></script>
+</body>
+</html>
